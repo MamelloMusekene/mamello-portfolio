@@ -10,9 +10,9 @@ const projects = [
     type: "CLIENT WEBSITE",
     year: "2026",
     description:
-      "A complete digital experience for a primary school, designed around clarity, accessibility and real-world client requirements.",
+      "Preview available — awaiting client approval before official publication.",
     accent: "plum",
-    href: "/work/lungisani",
+    href: "https://mamellomusekene.github.io/lungisani-preview/",
   },
   {
     number: "02",
@@ -22,7 +22,7 @@ const projects = [
     description:
       "An interactive South African travel experience combining destination discovery, live weather data, maps and external APIs.",
     accent: "coral",
-    href: "/work/world-explorer",
+    href: "https://mamellomusekene.github.io/world-explorer/",
     external: "https://mamellomusekene.github.io/world-explorer/",
   },
   {
@@ -33,7 +33,7 @@ const projects = [
     description:
       "A productivity platform bringing tasks, priorities, deadlines, dashboards, boards and calendar planning into one experience.",
     accent: "lavender",
-    href: "/work/smart-task-manager",
+    href: "https://expense-tracker-dashboard-hmuf.onrender.com/login",
   },
   {
     number: "04",
