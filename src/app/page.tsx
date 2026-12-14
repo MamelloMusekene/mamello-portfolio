@@ -488,7 +488,7 @@ function ProfileSection() {
           <p className="profile-lead">I'm Mamello Musekene, an emerging technology professional with a foundation in systems development and a growing focus on software project delivery, product thinking and technical coordination.</p>
           <p>I enjoy understanding how things work — from the code and data behind a system to the people, requirements and decisions that shape it. Development gives me the technical perspective; project and product thinking help me connect that work to a bigger purpose.</p>
           <p>My goal is to keep building useful technology while becoming stronger at the planning, communication and execution that turn good ideas into dependable products.</p>
-          <div className="profile-signoff"><span>MAKHAZHI MAMELLO MUSEKENE</span><span>DEVELOPER MINDSET / DELIVERY FOCUS</span></div>
+          <div className="profile-signoff"><span>MAKHADZI MAMELLO MUSEKENE</span><span>DEVELOPER MINDSET / DELIVERY FOCUS</span></div>
           <a className="underlined-link" href="https://www.linkedin.com/in/mamellomusekene-dev" target="_blank" rel="noreferrer">CONNECT ON LINKEDIN <span>↗</span></a>
         </div>
       </div>
