@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import type { ReactNode } from "react";
+import type { MouseEvent, ReactNode } from "react";
 import {
   motion,
   useMotionValue,
@@ -280,7 +280,7 @@ function HeroObject() {
   const rotateX = useTransform(smoothY, [-120, 120], [13, -13]);
   const rotateY = useTransform(smoothX, [-120, 120], [-16, 16]);
 
-  function moveObject(event: React.MouseEvent<HTMLDivElement>) {
+  function moveObject(event: MouseEvent<HTMLDivElement>) {
     const rect = event.currentTarget.getBoundingClientRect();
     pointerX.set(event.clientX - rect.left - rect.width / 2);
     pointerY.set(event.clientY - rect.top - rect.height / 2);
