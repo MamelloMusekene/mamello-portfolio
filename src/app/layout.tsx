@@ -2,9 +2,15 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Mamello Musekene | IT Project & Product Management",
+  title: "Mamello Musekene | Software Development & Project Delivery",
   description:
-    "Portfolio of Mamello Musekene — IT Project & Product Management × Systems Development.",
+    "Mamello Musekene — Systems Development, software projects, product thinking and technical project delivery. Explore selected work, skills, education and experience.",
+  openGraph: {
+    title: "Mamello Musekene | Software Development & Project Delivery",
+    description:
+      "A portfolio across software development, systems thinking and project delivery.",
+    type: "website",
+  },
 };
 
 export default function RootLayout({
